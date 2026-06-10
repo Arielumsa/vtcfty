@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Danzas de La Paz</title>
+    <link rel="stylesheet" href="../css/estilos.css" />
+  </head>
+  <body>
+    <div id="encabezado">
+      <h1>EXAMEN FINAL</h1>
+      <h2>Examen de Ariel Hernan Ayala Loza</h2>
+    </div>
+    <div id="banner">
+      <img src="../img/montaña.jpg" alt="Danzas" width="100%" />
+    </div>
+    <div id="contenido">
+      <h2>Danzas Típicas de La Paz</h2>
+      <p>
+        Complete el siguiente formulario para ingresar a la sección de danzas.
+      </p>
+      <label>Nombre:</label>
+      <input type="text" id="nombre" />
+      <br /><br />
+      <label>¿Desea ingresar?</label>
+      <select id="respuesta">
+        <option value="">Seleccione</option>
+        <option value="si">Sí</option>
+        <option value="no">No</option>
+      </select>
+      <br /><br />
+      <input type="button" value="Aceptar" onclick="ingresar()" />
+      <input type="reset" value="Limpiar" />
+      <br /><br />
+      <p id="mensaje"></p>
+      <img id="foto" src="" width="300" />
+    </div>
+    <div id="menu">
+      <a href="../index.html">Bienvenida</a>
+      <a href="historia.html">Historia</a>
+      <a href="personajes.html">Personajes</a>
+      <a href="platos.html">Platos Típicos</a>
+      <a href="danzas.html">Danzas</a>
+    </div>
+    <script src="../js/danzas.js"></script>
+  </body>
+</html>
